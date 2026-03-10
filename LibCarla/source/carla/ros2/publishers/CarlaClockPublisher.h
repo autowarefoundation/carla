@@ -23,7 +23,7 @@ namespace ros2 {
       };
 
       CarlaClockPublisher() :
-        BasePublisher("rt/clock"),
+        BasePublisher("rt/carla/clock"),
         _impl(std::make_shared<PublisherImpl<ClockMsgTraits>>()) {
           _impl->Init(GetBaseTopicName());
       }

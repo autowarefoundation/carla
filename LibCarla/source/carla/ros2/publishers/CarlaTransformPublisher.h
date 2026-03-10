@@ -26,7 +26,7 @@ namespace ros2 {
       };
 
       CarlaTransformPublisher() :
-        BasePublisher("rt/tf"),
+        BasePublisher("rt/carla/tf"),
         _impl(std::make_shared<PublisherImpl<TransformMsgTraits>>()) {
           _impl->Init(GetBaseTopicName());
       }
